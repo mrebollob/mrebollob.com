@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brócoli</title>
+    <link rel="stylesheet" href="../css/recipes-styles.css" />
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <a href="../index.html" class="site-title">Brócoli</a>
+            <button class="dark-mode-toggle" id="toggle-theme" aria-label="Toggle dark mode">
+                <span id="theme-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <section class="references">
+            <h2>¿Cuál elegir?</h2>
+            <ul>
+                <li><strong>Horno</strong> (18-22 min): dorado y crujiente.</li>
+                <li><strong>Air fryer</strong> (10-12 min): dorado por fuera, puntas crujientes y tierno por dentro.</li>
+                <li><strong>Sartén</strong> (7-8 min): sabroso y ligeramente tostado.</li>
+                <li><strong>Vapor</strong> (4-6 min): tierno y fresco.</li>
+            </ul>
+            <p>Recomendación: al horno o en air fryer con ajo, aceite de oliva y limón. Queda mucho más sabroso que
+                hervido y conserva una buena textura.</p>
+        </section>
+
+        <hr />
+
+        <!-- HORNO -->
+        <h2>Al horno</h2>
+
+        <section class="ingredients">
+            <h3>Ingredientes</h3>
+            <ul class="checklist" data-recipe="brocoli-horno">
+                <li><label><input type="checkbox">1 brócoli</label></li>
+                <li><label><input type="checkbox">1-2 cucharadas de aceite de oliva</label></li>
+                <li><label><input type="checkbox">1 diente de ajo picado</label></li>
+                <li><label><input type="checkbox">Sal y pimienta</label></li>
+                <li><label><input type="checkbox">Pimentón o ajo en polvo (opcional)</label></li>
+                <li><label><input type="checkbox">Limón</label></li>
+            </ul>
+            <button class="clear-checklist" onclick="clearChecklist('brocoli-horno')">Limpiar lista</button>
+        </section>
+
+        <section class="instructions">
+            <h3>Instrucciones</h3>
+            <ol>
+                <li>Corta el brócoli en floretes pequeños y similares.</li>
+                <li>Sécalo bien después de lavarlo.</li>
+                <li>Mezcla con el aceite, sal, pimienta y ajo.</li>
+                <li>Extiende en una bandeja sin amontonar.</li>
+                <li>Hornea a 210-220 °C durante 18-22 minutos.</li>
+                <li>Añade unas gotas de limón al servir.</li>
+            </ol>
+        </section>
+
+        <section class="references">
+            <h3>Notas</h3>
+            <ul>
+                <li>Deja que algunas puntas se tuesten bastante: ahí está buena parte del sabor.</li>
+                <li>Ideal para acompañar pollo, tofu, soja texturizada, arroz o patatas.</li>
+            </ul>
+        </section>
+
+        <hr />
+
+        <!-- AIR FRYER -->
+        <h2>Air fryer</h2>
+
+        <section class="ingredients">
+            <h3>Ingredientes (2 personas)</h3>
+            <ul class="checklist" data-recipe="brocoli-airfryer">
+                <li><label><input type="checkbox">1 brócoli mediano</label></li>
+                <li><label><input type="checkbox">1 cucharada de aceite de oliva</label></li>
+                <li><label><input type="checkbox">1 diente de ajo picado o ajo en polvo</label></li>
+                <li><label><input type="checkbox">Sal y pimienta</label></li>
+                <li><label><input type="checkbox">Pimentón dulce (opcional)</label></li>
+                <li><label><input type="checkbox">Un poco de limón</label></li>
+            </ul>
+            <button class="clear-checklist" onclick="clearChecklist('brocoli-airfryer')">Limpiar lista</button>
+        </section>
+
+        <section class="instructions">
+            <h3>Instrucciones</h3>
+            <ol>
+                <li>Lava y corta el brócoli en floretes pequeños.</li>
+                <li>Sécalo muy bien para que se dore en lugar de cocerse.</li>
+                <li>Mezcla con el aceite, ajo, sal, pimienta y pimentón.</li>
+                <li>Precalienta la air fryer a 190 °C.</li>
+                <li>Cocina durante 10-12 minutos.</li>
+                <li>A mitad de cocción, abre y agita la cesta.</li>
+                <li>Termina con unas gotas de limón.</li>
+            </ol>
+        </section>
+
+        <section class="references">
+            <h3>Trucos</h3>
+            <ul>
+                <li>No llenes demasiado la cesta: mejor cocinar en dos tandas.</li>
+                <li>Para las puntas más crujientes, añade 2-3 minutos a 200 °C.</li>
+                <li>Si el ajo está muy picado y es fresco, no lo añadas al principio porque se puede quemar. Mejor ajo
+                    en polvo o añadirlo a mitad de cocción.</li>
+                <li>Añade parmesano en los últimos 2 minutos (o levadura nutricional para una versión vegana).</li>
+                <li>Combinación recomendada: brócoli + ajo + pimentón + limón + semillas de sésamo. Queda estupendo
+                    como acompañamiento de arroz con soja texturizada.</li>
+            </ul>
+        </section>
+
+        <hr />
+
+        <!-- SARTÉN -->
+        <h2>Salteado en sartén</h2>
+
+        <section class="ingredients">
+            <h3>Ingredientes</h3>
+            <ul class="checklist" data-recipe="brocoli-sarten">
+                <li><label><input type="checkbox">1 brócoli</label></li>
+                <li><label><input type="checkbox">Un poco de aceite</label></li>
+                <li><label><input type="checkbox">2-3 cucharadas de agua</label></li>
+                <li><label><input type="checkbox">Opcional: ajo, salsa de soja y semillas de sésamo</label></li>
+            </ul>
+            <button class="clear-checklist" onclick="clearChecklist('brocoli-sarten')">Limpiar lista</button>
+        </section>
+
+        <section class="instructions">
+            <h3>Instrucciones</h3>
+            <ol>
+                <li>Corta el brócoli en floretes pequeños.</li>
+                <li>Añade un poco de aceite a una sartén.</li>
+                <li>Dora el brócoli durante 3-4 minutos.</li>
+                <li>Añade 2-3 cucharadas de agua y tapa.</li>
+                <li>Cocina otros 3-4 minutos.</li>
+                <li>Destapa y deja que se evapore el agua.</li>
+            </ol>
+        </section>
+
+        <section class="references">
+            <h3>Notas</h3>
+            <ul>
+                <li>Ideal si quieres algo rápido.</li>
+                <li>Con ajo, salsa de soja y semillas de sésamo tiene un toque asiático.</li>
+            </ul>
+        </section>
+
+        <hr />
+
+        <!-- VAPOR -->
+        <h2>Al vapor</h2>
+
+        <section class="ingredients">
+            <h3>Ingredientes</h3>
+            <ul class="checklist" data-recipe="brocoli-vapor">
+                <li><label><input type="checkbox">1 brócoli</label></li>
+                <li><label><input type="checkbox">Aceite de oliva virgen extra</label></li>
+                <li><label><input type="checkbox">Sal</label></li>
+                <li><label><input type="checkbox">Limón</label></li>
+            </ul>
+            <button class="clear-checklist" onclick="clearChecklist('brocoli-vapor')">Limpiar lista</button>
+        </section>
+
+        <section class="instructions">
+            <h3>Instrucciones</h3>
+            <ol>
+                <li>Pon agua a hervir.</li>
+                <li>Coloca el brócoli en una vaporera.</li>
+                <li>Cocina durante 4-6 minutos.</li>
+                <li>Retira cuando esté tierno pero todavía ligeramente crujiente.</li>
+                <li>Añade aceite de oliva virgen extra, sal y limón.</li>
+            </ol>
+        </section>
+
+        <section class="references">
+            <h3>Notas</h3>
+            <ul>
+                <li>La opción más sencilla si quieres conservar su sabor natural.</li>
+            </ul>
+        </section>
+
+        <hr />
+
+        <section class="references">
+            <h2>Aprovecha el tallo</h2>
+            <p>No tires el tallo del brócoli. Pela la parte exterior más dura, corta el interior en rodajas y cocínalo
+                junto con los floretes. Es perfectamente comestible y está muy rico.</p>
+        </section>
+    </div>
+
+    <script src="../scripts/theme.js"></script>
+    <script src="../scripts/checklist.js"></script>
+
+</body>
+
+</html>
